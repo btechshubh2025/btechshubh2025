@@ -1,224 +1,83 @@
-\<!-- PROFILE HEADER -->
+<!-- Premium GitHub Profile README | btechshubh2025 -->
 
-\<div align="center">
-
-# 👋 Hi, I'm Shubhanshu Aggarwal
-
-### 🐍 Python Full Stack Developer | Cloud Computing Enthusiast
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Django+%7C+Flask+%7C+REST+APIs;AWS+%7C+Docker+%7C+Cloud+Computing;Building+Clean+and+Reliable+Web+Apps](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Python+Full+Stack+Developer;Django+%7C+Flask+%7C+REST+APIs;AWS+%7C+Docker+%7C+Cloud+Computing;Building+Clean+and+Reliable+Web+Apps)" alt="Typing SVG" />
-
-\<p>   \<a href="[https://github.com/btechshubh2025](https://github.com/btechshubh2025)">     \<img src="[https://img.shields.io/badge/GitHub-btechshubh2025-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-btechshubh2025-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/shubh-fullstack-cloud](https://www.linkedin.com/in/shubh-fullstack-cloud)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:aggarwal.engineer2003\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1D4ED8,100:38BDF8&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,50:1D4ED8,100:38BDF8\&height=3)" width="100%" />
-
-\</div>
-
-\<!-- ABOUT ME -->
-
-## 👨‍💻 About Me
-
-I'm a **Python Full Stack Developer** and Computer Science & Engineering undergraduate at **Poornima University, Jaipur**.
-
-I enjoy building clean, reliable and user-friendly web applications using Python-based technologies. My focus is on backend development, REST APIs, database-driven applications and cloud technologies.
-
-- 🎓 Pursuing B.Tech in Computer Science & Engineering (2025–2028).
-- 🏅 Diploma in Computer Science & Engineering — 8.00 CGPA (First Honours).
-- 🐍 Experienced with Python, Django, Flask and Django REST Framework.
-- 🌐 Knowledge of HTML5, CSS3, JavaScript and React (Basic).
-- ☁️ Exploring AWS, Docker, Linux and Cloud Computing.
-- 🗄️ Working with MySQL, SQLite and MongoDB.
-- 🎯 Seeking Internship and Entry-Level opportunities in Full Stack Development and Cloud Computing.
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:1D4ED8,100:06B6D4&text=Shubhanshu%20Aggarwal&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%7C%20Cloud%20Enthusiast&descAlignY=58&descSize=17" alt="Profile banner"/>
+  <p>
+    <a href="https://shubhanshu-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+    <a href="https://www.linkedin.com/in/shubh-fullstack-cloud"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+    <a href="https://leetcode.com/u/aggarwalengineer2003"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+    <a href="https://www.hackerrank.com/profile/aggarwal_en2003"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
+  </p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+reliable+web+applications;Python+%7C+Django+%7C+Flask+%7C+REST+APIs;Exploring+Cloud%2C+Docker+%26+AWS;Always+learning.+Always+building." alt="Typing introduction"/>
+</div>
 
 ---
 
-## ⚡ Tech Stack & Skills
+## 👋 About Me
 
-### 💻 Programming Languages
+I'm **Shubhanshu Aggarwal**, a Computer Science and Engineering student and **Python Full Stack Developer** focused on building clean, reliable, and user-friendly web applications.
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,js,sql](https://skillicons.dev/icons?i=python,js,sql)" />
-\</p>
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at Poornima University, Jaipur.
+- 🐍 Building with **Python, Django, Flask, and Django REST Framework**.
+- 🌐 Comfortable with **HTML5, CSS3, JavaScript, and React (Basic)**.
+- ☁️ Exploring **AWS, Docker, Linux, and cloud technologies**.
+- 🗄️ Working with **MySQL, SQLite, and MongoDB**.
+- 🎯 Open to internship and entry-level opportunities in **Full Stack Development and Cloud Computing**.
 
-### 🎨 Frontend Development
+## 🧰 Tech Stack
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
-\</p>
+**Languages & Web**
+<p><img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Languages"/></p>
 
-### ⚙️ Backend Development
+**Frameworks & Databases**
+<p><img src="https://skillicons.dev/icons?i=django,flask,react,mysql,mongodb,sqlite" alt="Frameworks and databases"/></p>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=django,flask](https://skillicons.dev/icons?i=django,flask)" />
-\</p>
-
-`Django REST Framework` • `REST APIs` • `MVT Architecture`
-
-### 🗄️ Databases
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,sqlite,mongodb](https://skillicons.dev/icons?i=mysql,sqlite,mongodb)" />
-\</p>
-
-### ☁️ Cloud & DevOps
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,docker,linux,git,github](https://skillicons.dev/icons?i=aws,docker,linux,git,github)" />
-\</p>
-
----
-
-## 💼 Internship Experience
-
-### 📊 Data Analytics Intern
-
-**Shahbajaj Technoserve, Jaipur, Rajasthan**
-
-📅 July 2023 – August 2023 | 45 Days
-
-- Collected, cleaned and processed datasets using Python, SQL and Excel.
-- Created data visualizations for analytical reporting.
-- Supported data-driven decision-making through data analysis.
-
-### 🌐 Web Design Intern
-
-**Centre for Electronic Governance (Government of Rajasthan), Jaipur**
-
-📅 July 2022 | 24 Working Days
-
-- Developed responsive web interfaces.
-- Worked with HTML5, CSS3 and JavaScript.
-- Gained practical experience in web designing.
-
----
-
-## 🎓 Education
-
-| Qualification               | Institution                        | Achievement               |
-| --------------------------- | ---------------------------------- | ------------------------- |
-| B.Tech CSE (Lateral Entry)  | Poornima University, Jaipur        | 2025–2028 · Pursuing      |
-| Diploma CSE                 | Govt. Polytechnic College, Dholpur | 8.00 CGPA · First Honours |
-| Senior Secondary (12th PCM) | Nalanda Bal Vidhya Mandir          | 50.40%                    |
-| Secondary (10th)            | Stanford Convent School            | 51.17%                    |
-
----
-
-## 🏆 Certifications & Professional Learning
-
-| Platform                 | Certification / Achievement                    |
-| ------------------------ | ---------------------------------------------- |
-| University of Michigan   | Django for Everybody (4/4 courses)             |
-| University of Michigan   | Python for Everybody (5/5 courses)             |
-| freeCodeCamp             | Python Developer Certification                 |
-| HackerRank               | Python, JavaScript, React (Basic)              |
-| HackerRank               | Frontend Developer (React)                     |
-| Cisco Networking Academy | Network Technician Career Path                 |
-| IBM                      | Docker Essentials                              |
-| Linux Foundation         | Introduction to Linux (LFS101)                 |
-| AWS Skill Builder        | AWS Cloud Practitioner Essentials              |
-| Microsoft Learn          | Azure Fundamentals (AZ-900) Learning Paths     |
-| MongoDB                  | Python Developer Path                          |
-| Google Cloud             | Career Launchpad – Data Analytics              |
-| Google Cloud             | Vertex AI Prompt Design & Cybersecurity Badges |
-
----
+**Cloud, DevOps & Tools**
+<p><img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,vscode" alt="Cloud and tools"/></p>
 
 ## 🚀 Featured Projects
 
-\<div align="center">
+| Project | What it is | Stack |
+|---|---|---|
+| [Shubhanshu Portfolio](https://github.com/btechshubh2025/shubhanshu-portfolio) | Personal portfolio showcasing my profile, skills, and work. | HTML · CSS · JavaScript |
+| [HTML Web Page](https://github.com/btechshubh2025/HTML-WEB-PAGE) | Frontend practice and web page development. | HTML · CSS |
+| [HTML Tutorial](https://github.com/btechshubh2025/HTML-TUTORIAL) | HTML learning examples and practice. | HTML |
 
-\<a href="[https://github.com/btechshubh2025/scifi-calc](https://github.com/btechshubh2025/scifi-calc)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=btechshubh2025&repo=scifi-calc&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=btechshubh2025\&repo=scifi-calc\&theme=tokyonight\&hide_border=true)" /> \</a>
+## 🎓 Certifications & Continuous Learning
 
-\</div>
+- **freeCodeCamp** — Python Developer Certification
+- **University of Michigan (Coursera)** — Python for Everybody; Django for Everybody
+- **AWS Skill Builder** — AWS Cloud Practitioner Essentials
+- **Microsoft Learn** — Azure Fundamentals (AZ-900) learning paths
+- **IBM Developer Skills Network** — Docker Essentials
+- **The Linux Foundation** — Introduction to Linux (LFS101)
+- **Cisco Networking Academy** — Network Technician Career Path
+- **MongoDB** — Python Developer Path; India Student Skillathon 2026
+- **HackerRank** — Python, JavaScript, React (Basic), Frontend Developer (React)
 
-### 🧮 Sci-Fi Scientific Calculator
+## 📈 GitHub at a Glance
 
-A futuristic scientific calculator built using:
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=btechshubh2025&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=btechshubh2025&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=btechshubh2025&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+  <br/>
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=btechshubh2025&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies"/>
+</div>
 
-- HTML5
-- CSS3
-- JavaScript
+## 🤝 Let's Connect
 
-🔗 [**View Repository**](https://github.com/btechshubh2025/scifi-calc)
+I'm interested in connecting with developers, learning from the community, and collaborating on useful products.
 
-### 🌐 Personal Portfolio
-
-Explore my personal portfolio and development journey.
-
-🔗 [**Visit Portfolio**](https://shubhanshu-portfolio.onrender.com)
-
-🔗 [**Explore All Repositories**](https://github.com/btechshubh2025?tab=repositories)
-
----
-
-## 📊 GitHub Analytics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=btechshubh2025&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=btechshubh2025\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=btechshubh2025&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=btechshubh2025\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=btechshubh2025&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=btechshubh2025\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
----
-
-## 🐍 Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=btechshubh2025&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=btechshubh2025\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
-
-\</div>
-
----
-
-## 🌐 Connect With Me
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/shubh-fullstack-cloud](https://www.linkedin.com/in/shubh-fullstack-cloud)"> \<img src="[https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a>
-
-\<a href="[https://leetcode.com/u/aggarwalengineer2003](https://leetcode.com/u/aggarwalengineer2003)">
-\<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
-\</a>
-
-\<a href="[https://www.hackerrank.com/profile/aggarwal_en2003](https://www.hackerrank.com/profile/aggarwal_en2003)">
-\<img src="[https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge\&logo=hackerrank)" />
-\</a>
-
-\<a href="[https://credly.com/users/shubhanshu-aggarwal2003](https://credly.com/users/shubhanshu-aggarwal2003)">
-\<img src="[https://img.shields.io/badge/Credly-Certifications-orange?style=for-the-badge&logo=credly](https://img.shields.io/badge/Credly-Certifications-orange?style=for-the-badge\&logo=credly)" />
-\</a>
-
-\<a href="[https://github.com/btechshubh2025](https://github.com/btechshubh2025)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
-\</a>
-
-\<br/>\<br/>
-
-📧 **Email:** [aggarwal.engineer2003@gmail.com](mailto\:aggarwal.engineer2003@gmail.com)
-
-🌐 **Portfolio:** [shubhanshu-portfolio.onrender.com](https://shubhanshu-portfolio.onrender.com)
-
-📍 **Location:** Dholpur, Rajasthan, India
-
-\</div>
-
----
-
-\<div align="center">
-
-### 💡 "Building today, innovating for tomorrow."
-
-**Thanks for visiting my GitHub profile!**
-
-⭐ Feel free to explore my repositories and connect with me.
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:38BDF8\&height=100\&section=footer)" width="100%" />
-
-\</div>
+<div align="center">
+  <a href="https://shubhanshu-portfolio.onrender.com">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/shubh-fullstack-cloud">LinkedIn</a> •
+  <a href="https://github.com/btechshubh2025">GitHub</a> •
+  <a href="https://leetcode.com/u/aggarwalengineer2003">LeetCode</a> •
+  <a href="https://www.hackerrank.com/profile/aggarwal_en2003">HackerRank</a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=btechshubh2025&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  <br/><br/>
+  <i>“Build with curiosity. Improve with consistency.”</i>
+</div>
